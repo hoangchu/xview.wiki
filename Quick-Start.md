@@ -62,11 +62,11 @@ _Change the path to ILMerge.exe, TCMUploadAssembly.exe, config.xml and the folde
 If all went well then your project's dll is uploaded into Tridion after the rebuild action.
 
 ## Step 3. Create new Component Template in Template Builder
-Open Template Builder and create a new Component Template (CT). In our example we give this CT the name **Sample**.
+Open Template Builder and create a new Component Template (CT). In our example we give this CT the name _**Sample**_.
 
-In Template Builder, at the left-hand side you'll see the **SampleController** (and the project's dll) in the Building Blocks panel.
+In Template Builder, at the left-hand side you'll see the _**SampleController**_ (and the project's dll) in the Building Blocks panel.
 
-Drag the **SampleController** building block onto the new CT. Hit the Run button, then select a random component to preview.
+Drag the _**SampleController**_ building block onto the new CT. Hit the Run button, then select a random component to preview.
 
 What you'll see in the resulting output is the output of the XView's ControllerView. The ControllerView tells you either of the two:
 
@@ -74,7 +74,7 @@ What you'll see in the resulting output is the output of the XView's ControllerV
 1. You need to implement the missing view. In this case proceed with the instruction.
 
 ## Step 4. Add new View class
-Implement the missing SampleView. Add a new SampleView.cs to your project in the location specified by the ControllerView. Below is the C# code for the SampleView class.
+Implement the missing _**SampleView**_. Add a new _**SampleView.cs**_ to your project in the location specified by the ControllerView. Below is the C# code for the _**SampleView**_ class.
 
 ```csharp
 using Tridion.ContentManager.ContentManagement;
@@ -93,7 +93,7 @@ namespace Front.Tridion.Templating.Samples.Views.ComponentViews
 ```
 _If you named your class and project's namespace differently then change the class name and namespace in the code above to reflect your situation._
 
-**Rebuild **your project again and re-run in Template Builder.
+**Rebuild** your project again and re-run in Template Builder.
 
 If things went well you'll see an output produced by the SampleView.
 
