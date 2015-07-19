@@ -1,7 +1,7 @@
 # XView Basic Concept
 Before diving into XView coding it would be good to know about the basic concept of XView.
 
-![XView Architecture](xview.png)
+![XView Architecture](https://github.com/hoangchu/xview/xview.png)
 
 ## View and Model
 Tridion templating essentially involves developing Page Templates to render Pages and Component Templates to render Components.
